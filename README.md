@@ -259,7 +259,7 @@ oninput="loadServices()">
 
 </div>
 
-</section>
+</section>.
 
 
 <section class="section">
