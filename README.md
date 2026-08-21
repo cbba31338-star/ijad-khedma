@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -9,14 +10,17 @@
 
 <style>
 *{box-sizing:border-box}
+
 body{
 margin:0;
 font-family:Arial,Tahoma,sans-serif;
 background:#f5f7fa;
 color:#172033
 }
+
 button,input,textarea,select{font:inherit}
 button{cursor:pointer;border:0}
+
 header{
 height:65px;
 background:#0f766e;
@@ -29,8 +33,25 @@ position:sticky;
 top:0;
 z-index:20
 }
-.logo{font-size:21px;font-weight:800}
-.container{width:min(1100px,94%);margin:auto}
+
+.logo{
+font-size:21px;
+font-weight:800
+}
+
+.header-btn{
+background:#fff;
+color:#0f766e;
+padding:9px 16px;
+border-radius:9px;
+font-weight:bold
+}
+
+.container{
+width:min(1100px,94%);
+margin:auto
+}
+
 .hero{
 margin-top:22px;
 padding:28px 20px;
@@ -38,8 +59,17 @@ border-radius:20px;
 background:linear-gradient(135deg,#0f766e,#115e59);
 color:#fff
 }
-.hero h1{margin:0 0 8px;font-size:30px}
-.hero p{margin:0;opacity:.9}
+
+.hero h1{
+margin:0 0 8px;
+font-size:30px
+}
+
+.hero p{
+margin:0;
+opacity:.9
+}
+
 .search{
 margin-top:20px;
 background:#fff;
@@ -49,6 +79,7 @@ display:grid;
 grid-template-columns:1fr 190px 100px;
 gap:8px
 }
+
 input,textarea,select{
 width:100%;
 border:1px solid #d9dee7;
@@ -57,154 +88,299 @@ padding:12px;
 outline:none;
 background:#fff
 }
-input:focus,textarea:focus,select:focus{border-color:#0f766e}
+
+input:focus,
+textarea:focus,
+select:focus{
+border-color:#0f766e
+}
+
+.search button,
 .primary{
 background:#0f766e;
 color:#fff;
-padding:11px 16px;
-border-radius:10px
-}
-.white{
-background:#fff;
-color:#0f766e;
-padding:10px 14px;
-border-radius:10px
-}
-.section{margin-top:25px}
-.title{
-display:flex;
-align-items:center;
-justify-content:space-between;
-margin-bottom:14px
-}
-.filters{
-display:flex;
-gap:7px;
-overflow:auto
-}
-.filter{
-background:#fff;
-padding:9px 13px;
-border-radius:20px;
-white-space:nowrap
-}
-.filter.active{background:#0f766e;color:#fff}
-.grid{
-display:grid;
-grid-template-columns:repeat(auto-fill,minmax(270px,1fr));
-gap:15px
-}
-.card{
-background:#fff;
-border-radius:16px;
-padding:17px;
-box-shadow:0 4px 18px #0000000b
-}
-.card img{
-width:100%;
-height:160px;
-object-fit:cover;
-border-radius:12px;
-margin-bottom:10px
-}
-.cat{color:#0f766e;font-size:13px;font-weight:bold}
-.card h3{margin:7px 0}
-.desc{color:#667085;line-height:1.6}
-.location{color:#667085;font-size:13px}
-.price{font-size:19px;color:#0f766e;font-weight:bold}
-.cardbottom{
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:8px;
-margin-top:14px
-}
-.empty{
-background:#fff;
-padding:30px;
-border-radius:15px;
-text-align:center;
-color:#667085
+border-radius:10px;
+font-weight:bold
 }
 
-/* النوافذ */
-.overlay{
-position:fixed;
-inset:0;
-background:rgba(0,0,0,.55);
+.search button{
+padding:12px
+}
+
+.section-title{
+display:flex;
+align-items:center;
+justify-content:space-between;
+margin:30px 0 15px
+}
+
+.section-title h2{
+margin:0;
+font-size:22px
+}
+
+.count{
+color:#687386;
+font-size:14px
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:16px;
+padding-bottom:35px
+}
+
+.card{
+background:#fff;
+border:1px solid #e6e9ef;
+border-radius:15px;
+padding:18px;
+box-shadow:0 3px 12px rgba(0,0,0,.04);
+transition:.2s
+}
+
+.card:hover{
+transform:translateY(-3px);
+box-shadow:0 8px 22px rgba(0,0,0,.08)
+}
+
+.card-top{
+display:flex;
+align-items:center;
+gap:12px;
+margin-bottom:14px
+}
+
+.avatar{
+width:48px;
+height:48px;
+border-radius:50%;
+background:#d9f3ef;
+color:#0f766e;
 display:flex;
 align-items:center;
 justify-content:center;
-padding:15px;
-z-index:100
+font-size:22px;
+font-weight:bold
 }
-.modal{
-width:min(430px,100%);
-max-height:90vh;
-overflow:auto;
-background:#fff;
-border-radius:18px;
-padding:20px;
-box-shadow:0 15px 50px #0004
+
+.card h3{
+margin:0 0 4px;
+font-size:18px
 }
-.modalhead{
+
+.provider{
+font-size:13px;
+color:#687386
+}
+
+.category{
+display:inline-block;
+background:#ecfdf5;
+color:#0f766e;
+padding:5px 9px;
+border-radius:20px;
+font-size:12px;
+margin-bottom:10px
+}
+
+.description{
+color:#596579;
+font-size:14px;
+line-height:1.7;
+min-height:48px
+}
+
+.location{
+color:#687386;
+font-size:13px;
+margin:12px 0
+}
+
+.card-footer{
 display:flex;
 align-items:center;
 justify-content:space-between;
-margin-bottom:15px
+border-top:1px solid #edf0f4;
+padding-top:13px
 }
-.close{
-width:38px;
-height:38px;
-border-radius:50%;
-background:#f1f3f5;
-font-size:20px;
-color:#333
-}
-.field{margin-bottom:12px}
-.field label{
-display:block;
-font-size:14px;
-font-weight:bold;
-margin-bottom:6px
-}
-.password{
-position:relative
-}
-.password button{
-position:absolute;
-left:8px;
-top:7px;
-background:none;
-font-size:17px
-}
-.message{
-padding:11px;
-border-radius:9px;
-background:#ecfdf3;
-color:#047857;
-margin-bottom:12px;
-font-size:14px
-}
-.error{
-background:#fef2f2;
-color:#b91c1c
-}
-.link{
-color:#0f766e;
-font-weight:bold;
-cursor:pointer;
-text-align:center;
-margin-top:14px
-}
-.hidden{display:none!important}
 
-@media(max-width:650px){
-header{padding:0 3%}
-.hero h1{font-size:25px}
-.search{display:block}
-.search>*{margin-bottom:7px}
-.grid{grid-template-columns:1fr}
+.price{
+font-weight:bold;
+color:#0f766e
+}
+
+.contact{
+background:#0f766e;
+color:#fff;
+padding:8px 13px;
+border-radius:8px;
+font-size:13px
+}
+
+.empty{
+grid-column:1/-1;
+background:#fff;
+border-radius:15px;
+padding:35px;
+text-align:center;
+color:#687386
+}
+
+.modal{
+display:none;
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.5);
+z-index:100;
+align-items:center;
+justify-content:center;
+padding:20px
+}
+
+.modal.show{
+display:flex
+}
+
+.modal-box{
+background:#fff;
+width:min(520px,100%);
+border-radius:18px;
+padding:24px;
+max-height:90vh;
+overflow:auto
+}
+
+.modal-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px
+}
+
+.modal-header h2{
+margin:0
+}
+
+.close{
+background:#f1f3f5;
+width:35px;
+height:35px;
+border-radius:50%;
+font-size:20px
+}
+
+.form-group{
+margin-bottom:14px
+}
+
+.form-group label{
+display:block;
+font-weight:bold;
+font-size:14px;
+margin-bottom:7px
+}
+
+textarea{
+min-height:100px;
+resize:vertical
+}
+
+.form-actions{
+display:flex;
+gap:8px;
+margin-top:20px
+}
+
+.form-actions button{
+flex:1;
+padding:12px;
+border-radius:10px
+}
+
+.cancel{
+background:#eef1f4
+}
+
+footer{
+background:#172033;
+color:#fff;
+padding:25px 5%;
+text-align:center;
+font-size:13px
+}
+
+.loading{
+grid-column:1/-1;
+text-align:center;
+padding:35px;
+color:#687386
+}
+
+.toast{
+position:fixed;
+bottom:20px;
+left:20px;
+background:#172033;
+color:#fff;
+padding:12px 18px;
+border-radius:10px;
+display:none;
+z-index:200
+}
+
+.toast.show{
+display:block
+}
+
+@media(max-width:800px){
+.services{
+grid-template-columns:repeat(2,1fr)
+}
+
+.search{
+grid-template-columns:1fr 1fr
+}
+
+.search button{
+grid-column:1/-1
+}
+}
+
+@media(max-width:550px){
+header{
+padding:0 4%
+}
+
+.logo{
+font-size:18px
+}
+
+.header-btn{
+padding:8px 11px;
+font-size:13px
+}
+
+.hero{
+padding:22px 16px
+}
+
+.hero h1{
+font-size:24px
+}
+
+.search{
+grid-template-columns:1fr
+}
+
+.search button{
+grid-column:auto
+}
+
+.services{
+grid-template-columns:1fr
+}
 }
 </style>
 </head>
@@ -212,877 +388,541 @@ header{padding:0 3%}
 <body>
 
 <header>
-<div class="logo">🔎 إيجاد خدمة 🇩🇿</div>
-
-<div>
-<button id="loginBtn" class="white" onclick="openLogin()">
-تسجيل الدخول
+<div class="logo">إيجاد خدمة 🇩🇿</div>
+<button class="header-btn" onclick="openModal()">
+أضف خدمتك
 </button>
-
-<button id="logoutBtn" class="white hidden" onclick="logout()">
-خروج
-</button>
-</div>
 </header>
-
 
 <main class="container">
 
 <section class="hero">
-<h1>إيجاد خدمة بسهولة</h1>
-<p>ابحث عن الخدمات في ولايتك أو انشر خدمتك للزبائن.</p>
+<h1>ابحث عن الخدمة التي تحتاجها</h1>
+<p>اعثر على مقدمي الخدمات بالقرب منك في الجزائر بسهولة.</p>
 
 <div class="search">
-<input id="search"
-placeholder="ما الخدمة التي تبحث عنها؟"
-oninput="loadServices()">
+<input
+id="searchInput"
+type="search"
+placeholder="مثلاً: كهربائي، مصمم، مصلح سيارات..."
+oninput="filterServices()"
+>
 
-<select id="searchWilaya" onchange="loadServices()">
-<option value="">كل الولايات</option>
+<select id="categoryFilter" onchange="filterServices()">
+<option value="">كل التصنيفات</option>
+<option value="منزل">المنزل</option>
+<option value="تقنية">تقنية</option>
+<option value="تعليم">تعليم</option>
+<option value="نقل">نقل</option>
+<option value="تصميم">تصميم</option>
+<option value="صيانة">صيانة</option>
+<option value="أخرى">أخرى</option>
 </select>
 
-<button class="primary" onclick="loadServices()">بحث</button>
+<button onclick="filterServices()">بحث</button>
 </div>
 </section>
 
-
-<section class="section">
-
-<div class="filters">
-
-<button class="filter active" onclick="category('',this)">الكل</button>
-<button class="filter" onclick="category('منزل',this)">🏠 منزل</button>
-<button class="filter" onclick="category('تقنية',this)">💻 تقنية</button>
-<button class="filter" onclick="category('تصميم',this)">🎨 تصميم</button>
-<button class="filter" onclick="category('نقل',this)">🚗 نقل</button>
-<button class="filter" onclick="category('أخرى',this)">📦 أخرى</button>
-
+<div class="section-title">
+<h2>الخدمات المتاحة</h2>
+<span class="count" id="serviceCount">0 خدمة</span>
 </div>
 
-</section>.
-
-
-<section class="section">
-
-<div class="title">
-<h2>الخدمات</h2>
-
-<button class="primary" onclick="openService()">
-+ نشر خدمة
-</button>
-</div>
-
-<div id="services" class="grid"></div>
-
+<section id="services" class="services">
+<div class="loading">جاري تحميل الخدمات...</div>
 </section>
 
 </main>
 
+<footer>
+© 2026 إيجاد خدمة 🇩🇿 — منصة للعثور على مقدمي الخدمات في الجزائر
+</footer>
 
-<!-- تسجيل الدخول -->
+<!-- Modal -->
+<div class="modal" id="serviceModal">
 
-<div id="loginModal" class="overlay hidden">
+<div class="modal-box">
 
-<div class="modal">
-
-<div class="modalhead">
-<h2 id="authTitle">تسجيل الدخول</h2>
-
-<button class="close" onclick="closeAll()">×</button>
+<div class="modal-header">
+<h2>إضافة خدمتك</h2>
+<button class="close" onclick="closeModal()">×</button>
 </div>
 
-<div id="authMsg"></div>
+<form id="serviceForm">
 
-<div id="nameField" class="field hidden">
-<label>الاسم الكامل</label>
-<input id="name" placeholder="اكتب اسمك">
+<div class="form-group">
+<label>اسم الخدمة</label>
+<input
+id="serviceName"
+required
+placeholder="مثلاً: تصليح مكيفات"
+>
 </div>
 
-<div id="wilayaField" class="field hidden">
-<label>الولاية</label>
-<select id="accountWilaya"></select>
+<div class="form-group">
+<label>اسم مقدم الخدمة</label>
+<input
+id="providerName"
+required
+placeholder="اسمك أو اسم النشاط"
+>
 </div>
 
-<div class="field">
-<label>البريد الإلكتروني</label>
-<input id="email" type="email" placeholder="example@email.com">
-</div>
-
-<div class="field">
-<label>كلمة المرور</label>
-
-<div class="password">
-<input id="password" type="password">
-<button type="button" onclick="togglePassword()">👁️</button>
-</div>
-
-</div>
-
-<button class="primary" style="width:100%" onclick="submitAuth()">
-<span id="authButton">دخول</span>
-</button>
-
-<div class="link" onclick="toggleAuth()" id="switchAuth">
-إنشاء حساب جديد
-</div>
-
-</div>
-</div>
-
-
-<!-- نشر خدمة -->
-
-<div id="serviceModal" class="overlay hidden">
-
-<div class="modal">
-
-<div class="modalhead">
-<h2>نشر خدمة</h2>
-<button class="close" onclick="closeAll()">×</button>
-</div>
-
-<div id="serviceMsg"></div>
-
-<div class="field">
-<label>اسم الخدمة *</label>
-<input id="serviceTitle" placeholder="مثال: تصليح الهواتف">
-</div>
-
-<div class="field">
-<label>الوصف</label>
-<textarea id="serviceDesc" placeholder="اكتب تفاصيل خدمتك"></textarea>
-</div>
-
-<div class="field">
+<div class="form-group">
 <label>التصنيف</label>
-<select id="serviceCategory">
-<option>منزل</option>
-<option>تقنية</option>
-<option>تصميم</option>
-<option>نقل</option>
-<option>أخرى</option>
+<select id="serviceCategory" required>
+<option value="">اختر التصنيف</option>
+<option value="منزل">المنزل</option>
+<option value="تقنية">تقنية</option>
+<option value="تعليم">تعليم</option>
+<option value="نقل">نقل</option>
+<option value="تصميم">تصميم</option>
+<option value="صيانة">صيانة</option>
+<option value="أخرى">أخرى</option>
 </select>
 </div>
 
-<div class="field">
-<label>الولاية *</label>
-<select id="serviceWilaya"></select>
+<div class="form-group">
+<label>الولاية / المدينة</label>
+<input
+id="serviceLocation"
+required
+placeholder="مثلاً: الجزائر العاصمة"
+>
 </div>
 
-<div class="field">
-<label>البلدية</label>
-<input id="serviceCommune" placeholder="اسم البلدية">
+<div class="form-group">
+<label>السعر</label>
+<input
+id="servicePrice"
+placeholder="مثلاً: ابتداءً من 1500 دج"
+>
 </div>
 
-<div class="field">
-<label>السعر بالدينار</label>
-<input id="servicePrice" type="number" min="0" placeholder="1500">
+<div class="form-group">
+<label>رقم الهاتف</label>
+<input
+id="servicePhone"
+type="tel"
+required
+placeholder="05xxxxxxxx"
+>
 </div>
 
-<div class="field">
-<label>رابط صورة الخدمة</label>
-<input id="serviceImage" placeholder="https://...">
+<div class="form-group">
+<label>وصف الخدمة</label>
+<textarea
+id="serviceDescription"
+required
+placeholder="اكتب وصفاً مختصراً للخدمة..."
+></textarea>
 </div>
 
-<button class="primary" style="width:100%" onclick="createService()">
-نشر الخدمة
+<div class="form-actions">
+<button type="button" class="cancel" onclick="closeModal()">
+إلغاء
 </button>
 
+<button type="submit" class="primary">
+إضافة الخدمة
+</button>
+</div>
+
+</form>
+
 </div>
 </div>
 
+<div class="toast" id="toast"></div>
 
 <script>
 
-/* ================================
-   SUPABASE
-================================ */
+/* =========================================
+   إعداد Supabase
+   ضع بيانات مشروعك هنا
+========================================= */
 
-const SUPABASE_URL =
-"https://hkeaubbiztxursxjcvcb.supabase.co";
+const SUPABASE_URL = "YOUR_SUPABASE_URL";
+const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+sb_publishable_fGfA9YCjvhW-25zDlLcgVg_72jHwvlu
+let supabaseClient = null;
 
-const SUPABASE_KEY =
-"ضع_هنا_مفتاح_sb_publishable_الخاص_بك";
-
-const db =
-supabase.createClient(
+if (
+SUPABASE_URL !== "YOUR_SUPABASE_URL" &&
+SUPABASE_ANON_KEY !== "YOUR_SUPABASE_ANON_KEY"
+) {
+supabaseClient = window.supabase.createClient(
 SUPABASE_URL,
-SUPABASE_KEY
+SUPABASE_ANON_KEY
 );
+}
 
+/* =========================================
+   بيانات تجريبية
+========================================= */
 
-/* sb_publishable_fGfA9YCjvhW-25zDlLcgVg_72jHwvlu
-   الولايات ا
+const demoServices = [
 
-const wilayas = [
-"أدرار","الشلف","الأغواط","أم البواقي","باتنة",
-"بجاية","بسكرة","بشار","البليدة","البويرة",
-"تمنراست","تبسة","تلمسان","تيارت","تيزي وزو",
-"الجزائر","الجلفة","جيجل","سطيف","سعيدة",
-"سكيكدة","سيدي بلعباس","عنابة","قالمة","قسنطينة",
-"المدية","مستغانم","المسيلة","معسكر","ورقلة",
-"وهران","البيض","إليزي","برج بوعريريج","بومرداس",
-"الطارف","تندوف","تيسمسيلت","الوادي","خنشلة",
-"سوق أهراس","تيبازة","ميلة","عين الدفلى","النعامة",
-"عين تموشنت","غرداية","غليزان",
-"تيميمون","برج باجي مختار","أولاد جلال","بني عباس",
-"عين صالح","عين قزام","تقرت","جانت","المغير",
-"المنيعة"
+{
+id:1,
+name:"تصليح الأجهزة المنزلية",
+provider:"أحمد للصيانة",
+category:"صيانة",
+location:"الجزائر العاصمة",
+price:"ابتداءً من 1500 دج",
+phone:"0550000000",
+description:"تصليح الثلاجات والغسالات والمكيفات والأجهزة المنزلية."
+},
+
+{
+id:2,
+name:"تصميم مواقع إلكترونية",
+provider:"DZ Web Studio",
+category:"تقنية",
+location:"وهران",
+price:"ابتداءً من 20000 دج",
+phone:"0560000000",
+description:"تصميم وتطوير مواقع إلكترونية للشركات والمشاريع الصغيرة."
+},
+
+{
+id:3,
+name:"دروس خصوصية",
+provider:"أستاذ محمد",
+category:"تعليم",
+location:"قسنطينة",
+price:"1500 دج / ساعة",
+phone:"0570000000",
+description:"دروس خصوصية في الرياضيات والفيزياء لجميع المستويات."
+},
+
+{
+id:4,
+name:"تصميم شعارات",
+provider:"Creative DZ",
+category:"تصميم",
+location:"البليدة",
+price:"ابتداءً من 3000 دج",
+phone:"0580000000",
+description:"تصميم شعارات وهوية بصرية للمؤسسات والمشاريع."
+},
+
+{
+id:5,
+name:"نقل الأثاث",
+provider:"نقل الجزائر",
+category:"نقل",
+location:"سطيف",
+price:"حسب المسافة",
+phone:"0590000000",
+description:"خدمة نقل الأثاث والمعدات داخل الولاية وخارجها."
+},
+
+{
+id:6,
+name:"تنظيف المنازل",
+provider:"خدمات المنزل",
+category:"منزل",
+location:"عنابة",
+price:"ابتداءً من 2000 دج",
+phone:"0600000000",
+description:"تنظيف شامل للمنازل والمكاتب مع إمكانية الحجز المسبق."
+}
+
 ];
 
+let services = [...demoServices];
 
-/* ================================
-   الحالة
-================================ */
-
-let user = null;
-let selectedCategory = "";
-let registerMode = false;
-
-
-/* ================================
-   تعبئة الولايات
-================================ */
-
-function fillWilayas(){
-
-const selects = [
-"searchWilaya",
-"accountWilaya",
-"serviceWilaya"
-];
-
-selects.forEach(id=>{
-
-const select =
-document.getElementById(id);
-
-if(!select)return;
-
-wilayas.forEach(w=>{
-
-const option =
-document.createElement("option");
-
-option.value = w;
-option.textContent = w;
-
-select.appendChild(option);
-
-});
-
-});
-
-}
-
-
-/* ================================
-   النوافذ
-================================ */
-
-function openLogin(){
-
-document
-.getElementById("loginModal")
-.classList.remove("hidden");
-
-}
-
-function openService(){
-
-if(!user){
-
-openLogin();
-
-return;
-
-}
-
-document
-.getElementById("serviceModal")
-.classList.remove("hidden");
-
-}
-
-function closeAll(){
-
-document
-.querySelectorAll(".overlay")
-.forEach(x=>
-x.classList.add("hidden")
-);
-
-}
-
-
-/* ================================
-   تبديل الدخول / التسجيل
-================================ */
-
-function toggleAuth(){
-
-registerMode = !registerMode;
-
-document.getElementById("authTitle")
-.textContent =
-registerMode
-? "إنشاء حساب"
-: "تسجيل الدخول";
-
-document.getElementById("authButton")
-.textContent =
-registerMode
-? "إنشاء الحساب"
-: "دخول";
-
-document.getElementById("switchAuth")
-.textContent =
-registerMode
-? "لدي حساب بالفعل"
-: "إنشاء حساب جديد";
-
-document.getElementById("nameField")
-.classList.toggle(
-"hidden",
-!registerMode
-);
-
-document.getElementById("wilayaField")
-.classList.toggle(
-"hidden",
-!registerMode
-);
-
-}
-
-
-/* ================================
-   كلمة المرور
-================================ */
-
-function togglePassword(){
-
-const input =
-document.getElementById("password");
-
-input.type =
-input.type === "password"
-? "text"
-: "password";
-
-}
-
-
-/* ================================
-   رسائل
-================================ */
-
-function authMessage(text,error=false){
-
-document.getElementById("authMsg")
-.innerHTML =
-`<div class="message ${error?"error":""}">
-${escapeHTML(text)}
-</div>`;
-
-}
-
-function serviceMessage(text,error=false){
-
-document.getElementById("serviceMsg")
-.innerHTML =
-`<div class="message ${error?"error":""}">
-${escapeHTML(text)}
-</div>`;
-
-}
-
-
-/* ================================
-   التسجيل / الدخول
-================================ */
-
-async function submitAuth(){
-
-const email =
-document.getElementById("email")
-.value.trim();
-
-const password =
-document.getElementById("password")
-.value;
-
-if(!email || !password){
-
-authMessage(
-"أدخل البريد الإلكتروني وكلمة المرور.",
-true
-);
-
-return;
-
-}
-
-
-if(registerMode){
-
-const name =
-document.getElementById("name")
-.value.trim();
-
-const wilaya =
-document.getElementById("accountWilaya")
-.value;
-
-
-if(!name){
-
-authMessage(
-"أدخل اسمك.",
-true
-);
-
-return;
-
-}
-
-
-const result =
-await db.auth.signUp({
-
-email,
-password,
-
-options:{
-data:{
-full_name:name,
-wilaya:wilaya
-}
-}
-
-});
-
-
-if(result.error){
-
-authMessage(
-result.error.message,
-true
-);
-
-return;
-
-}
-
-
-authMessage(
-"تم إنشاء الحساب بنجاح. إذا طُلب منك تأكيد البريد الإلكتروني، افتح بريدك وأكّد الحساب."
-);
-
-return;
-
-}
-
-
-const result =
-await db.auth.signInWithPassword({
-
-email,
-password
-
-});
-
-
-if(result.error){
-
-authMessage(
-result.error.message,
-true
-);
-
-return;
-
-}
-
-closeAll();
-
-}
-
-
-/* ================================
-   المستخدم
-================================ */
-
-async function refreshUser(){
-
-const result =
-await db.auth.getUser();
-
-user =
-result.data.user || null;
-
-document
-.getElementById("loginBtn")
-.classList.toggle(
-"hidden",
-!!user
-);
-
-document
-.getElementById("logoutBtn")
-.classList.toggle(
-"hidden",
-!user
-);
-
-}
-
-
-/* ================================
-   الخروج
-================================ */
-
-async function logout(){
-
-await db.auth.signOut();
-
-user = null;
-
-}
-
-
-/* ================================
-   التصنيف
-================================ */
-
-function category(value,button){
-
-selectedCategory = value;
-
-document
-.querySelectorAll(".filter")
-.forEach(x=>
-x.classList.remove("active")
-);
-
-button.classList.add("active");
-
-loadServices();
-
-}
-
-
-/* ================================
+/* =========================================
    تحميل الخدمات
-================================ */
+========================================= */
 
 async function loadServices(){
 
-const box =
-document.getElementById("services");
+if(!supabaseClient){
+renderServices(services);
+return;
+}
 
-box.innerHTML =
-`<div class="empty">جاري تحميل الخدمات...</div>`;
+try{
 
-
-let query =
-db
+const { data, error } = await supabaseClient
 .from("services")
 .select("*")
-.order(
-"created_at",
-{ascending:false}
-);
+.order("created_at",{ascending:false});
 
+if(error) throw error;
 
-const search =
-document.getElementById("search")
-.value.trim();
+services = data || [];
 
-const wilaya =
-document.getElementById("searchWilaya")
-.value;
+renderServices(services);
 
+}catch(error){
 
-if(search){
+console.error(error);
 
-query =
-query.or(
-`title.ilike.%${search}%,description.ilike.%${search}%`
-);
+showToast("تعذر الاتصال بقاعدة البيانات");
+
+renderServices(services);
+}
 
 }
 
-if(wilaya){
+/* =========================================
+   عرض الخدمات
+========================================= */
 
-query =
-query.eq(
-"wilaya",
-wilaya
-);
+function renderServices(list){
 
-}
+const container = document.getElementById("services");
 
-if(selectedCategory){
+document.getElementById("serviceCount").textContent =
+`${list.length} خدمة`;
 
-query =
-query.eq(
-"category",
-selectedCategory
-);
+if(!list.length){
 
-}
-
-
-const result =
-await query;
-
-
-if(result.error){
-
-box.innerHTML =
-`<div class="empty">
-${escapeHTML(result.error.message)}
-</div>`;
+container.innerHTML = `
+<div class="empty">
+لا توجد خدمات مطابقة لبحثك.
+</div>
+`;
 
 return;
-
 }
 
+container.innerHTML = list.map(service => `
 
-if(!result.data.length){
-
-box.innerHTML =
-`<div class="empty">
-لا توجد خدمات حاليًا.
-</div>`;
-
-return;
-
-}
-
-
-box.innerHTML =
-result.data
-.map(serviceCard)
-.join("");
-
-}
-
-
-/* ================================
-   بطاقة الخدمة
-================================ */
-
-function serviceCard(s){
-
-const image =
-s.image_url
-?
-`<img src="${escapeHTML(s.image_url)}"
-onerror="this.style.display='none'">`
-:"";
-
-
-return `
 <article class="card">
 
-${image}
+<div class="card-top">
 
-<div class="cat">
-${escapeHTML(s.category || "أخرى")}
+<div class="avatar">
+${getInitial(service.provider || service.name)}
 </div>
 
-<h3>
-${escapeHTML(s.title)}
-</h3>
+<div>
+<h3>${escapeHTML(service.name)}</h3>
 
-<div class="desc">
-${escapeHTML(s.description || "لا يوجد وصف")}
+<div class="provider">
+${escapeHTML(service.provider || "")}
+</div>
 </div>
 
-<p class="location">
-📍 ${escapeHTML(s.wilaya)}
-${s.commune
-? " - "+escapeHTML(s.commune)
-:""}
-</p>
-
-<div class="cardbottom">
-
-<div class="price">
-${Number(s.price||0)
-.toLocaleString("ar-DZ")} دج
 </div>
 
-<button class="primary"
-onclick="requestService('${s.id}')">
-طلب الخدمة
+<span class="category">
+${escapeHTML(service.category || "أخرى")}
+</span>
+
+<div class="description">
+${escapeHTML(service.description || "لا يوجد وصف للخدمة.")}
+</div>
+
+<div class="location">
+📍 ${escapeHTML(service.location || "الجزائر")}
+</div>
+
+<div class="card-footer">
+
+<span class="price">
+${escapeHTML(service.price || "السعر عند الطلب")}
+</span>
+
+<button
+class="contact"
+onclick="contactProvider('${escapeJS(service.phone || "")}')"
+>
+اتصل
 </button>
 
 </div>
 
 </article>
-`;
+
+`).join("");
 
 }
 
+/* =========================================
+   البحث والتصفية
+========================================= */
 
-/* ================================
-   إنشاء خدمة
-================================ */
+function filterServices(){
 
-async function createService(){
-
-if(!user){
-
-openLogin();
-
-return;
-
-}
-
-
-const title =
-document.getElementById("serviceTitle")
-.value.trim();
-
-const description =
-document.getElementById("serviceDesc")
-.value.trim();
+const search =
+document.getElementById("searchInput")
+.value
+.trim()
+.toLowerCase();
 
 const category =
-document.getElementById("serviceCategory")
+document.getElementById("categoryFilter")
 .value;
 
-const wilaya =
-document.getElementById("serviceWilaya")
-.value;
+const filtered = services.filter(service => {
 
-const commune =
-document.getElementById("serviceCommune")
-.value.trim();
+const text = `
+${service.name || ""}
+${service.provider || ""}
+${service.description || ""}
+${service.location || ""}
+${service.category || ""}
+`.toLowerCase();
 
-const price =
-Number(
-document.getElementById("servicePrice")
-.value || 0
-);
+const matchesSearch =
+!search || text.includes(search);
 
-const image =
-document.getElementById("serviceImage")
-.value.trim() || null;
+const matchesCategory =
+!category || service.category === category;
 
+return matchesSearch && matchesCategory;
 
-if(!title || !wilaya){
+});
 
-serviceMessage(
-"أدخل اسم الخدمة والولاية.",
-true
-);
-
-return;
-
+renderServices(filtered);
 }
 
+/* =========================================
+   إضافة خدمة
+========================================= */
 
-const result =
-await db
+document
+.getElementById("serviceForm")
+.addEventListener("submit", async function(e){
+
+e.preventDefault();
+
+const newService = {
+
+name: document.getElementById("serviceName").value.trim(),
+
+provider: document.getElementById("providerName").value.trim(),
+
+category: document.getElementById("serviceCategory").value,
+
+location: document.getElementById("serviceLocation").value.trim(),
+
+price: document.getElementById("servicePrice").value.trim(),
+
+phone: document.getElementById("servicePhone").value.trim(),
+
+description:
+document.getElementById("serviceDescription").value.trim()
+
+};
+
+if(supabaseClient){
+
+try{
+
+const {data,error} = await supabaseClient
 .from("services")
-.insert({
+.insert([newService])
+.select()
+.single();
 
-user_id:user.id,
-title,
-description,
-category,
-wilaya,
-commune,
-price,
-image_url:image
+if(error) throw error;
+
+services.unshift(data);
+
+showToast("تمت إضافة خدمتك بنجاح");
+
+}catch(error){
+
+console.error(error);
+
+showToast("حدث خطأ أثناء إضافة الخدمة");
+
+return;
+}
+
+}else{
+
+newService.id = Date.now();
+
+services.unshift(newService);
+
+showToast("تمت إضافة الخدمة محلياً");
+
+}
+
+renderServices(services);
+
+document.getElementById("serviceForm").reset();
+
+closeModal();
 
 });
 
+/* =========================================
+   النافذة المنبثقة
+========================================= */
 
-if(result.error){
+function openModal(){
 
-serviceMessage(
-result.error.message,
-true
-);
-
-return;
-
-}
-
-
-closeAll();
-
-loadServices();
-
-alert("تم نشر الخدمة بنجاح ✅");
+document
+.getElementById("serviceModal")
+.classList.add("show");
 
 }
 
+function closeModal(){
 
-/* ================================
-   طلب الخدمة
-================================ */
-
-async function requestService(serviceId){
-
-if(!user){
-
-openLogin();
-
-return;
+document
+.getElementById("serviceModal")
+.classList.remove("show");
 
 }
 
+document
+.getElementById("serviceModal")
+.addEventListener("click",function(e){
 
-const message =
-prompt(
-"اكتب رسالة لصاحب الخدمة:"
-);
-
-if(message === null)return;
-
-
-const result =
-await db
-.from("service_requests")
-.insert({
-
-service_id:serviceId,
-client_id:user.id,
-message,
-status:"pending"
+if(e.target === this){
+closeModal();
+}
 
 });
 
+/* =========================================
+   الاتصال بمقدم الخدمة
+========================================= */
 
-if(result.error){
+function contactProvider(phone){
 
-alert(result.error.message);
+if(!phone){
+
+showToast("رقم الهاتف غير متوفر");
 
 return;
+}
+
+const cleanPhone =
+phone.replace(/[^\d+]/g,"");
+
+window.location.href =
+`tel:${cleanPhone}`;
 
 }
 
+/* =========================================
+   أدوات مساعدة
+========================================= */
 
-alert(
-"تم إرسال طلبك بنجاح ✅"
-);
+function getInitial(name){
+
+if(!name) return "خ";
+
+return name
+.trim()
+.charAt(0)
+.toUpperCase();
 
 }
-
-
-/* ================================
-   حماية النص
-================================ */
 
 function escapeHTML(value){
 
-return String(value ?? "")
+return String(value)
 .replace(/&/g,"&amp;")
 .replace(/</g,"&lt;")
 .replace(/>/g,"&gt;")
@@ -1091,23 +931,36 @@ return String(value ?? "")
 
 }
 
+function escapeJS(value){
 
-/* ================================
-   البداية
-================================ */
+return String(value)
+.replace(/\\/g,"\\\\")
+.replace(/'/g,"\\'")
+.replace(/\n/g,"\\n")
+.replace(/\r/g,"\\r");
 
-fillWilayas();
+}
 
-refreshUser();
+function showToast(message){
+
+const toast =
+document.getElementById("toast");
+
+toast.textContent = message;
+
+toast.classList.add("show");
+
+setTimeout(()=>{
+toast.classList.remove("show");
+},3000);
+
+}
+
+/* =========================================
+   تشغيل التطبيق
+========================================= */
 
 loadServices();
-
-
-db.auth.onAuthStateChange(
-async ()=>{
-await refreshUser();
-}
-);
 
 </script>
 
